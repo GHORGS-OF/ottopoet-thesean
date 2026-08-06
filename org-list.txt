@@ -1,0 +1,12 @@
+Agents-Of
+TypesAndLevelsOf
+RULES-OF
+TREE-OF
+GHORGS-OF
+CARDS-OF
+SKILL-OF
+MAPS-OF
+OTTOPOET-00Q
+PlayFieldMultiplier
+Office-Of
+decks-of
