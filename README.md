@@ -1,11 +1,14 @@
 # GHORGS-OF/ottopoet-thesean
 
 > Registry of real GitHub org memberships for the `ottopoet-thesean` account.
-> Modeled on `GHORGS-OF/DarienSirius`'s annotation style, but not its content --
-> that repo documents a much larger, account-specific cosmology (DISQO_HORSE,
-> 366-org target, Q-cipher, POLARIS lineage) that doesn't apply here. This
-> registry describes only what's actually true for this account: 12 real org
-> memberships, annotated honestly, nothing projected or aspirational.
+> **Correction, 2026-08-06**: the DISQO_HORSE architecture (366 orgs = 3x122
+> Mental/Physical/Subtle bodies) is the shared swarm-wide target, not a
+> cosmology private to the `DarienSirius` account -- an earlier version of
+> this README wrongly stripped it out on that assumption. `GHORGS-OF/
+> DarienSirius` is simply where it's most fully documented, because that
+> account has built the most of it so far (274/366, ~75%). This account's
+> 12 orgs are a real, much earlier-stage subset of the *same* target, not a
+> separate framework.
 
 ---
 
@@ -14,12 +17,41 @@
 | Metric | Value |
 |--------|-------|
 | Orgs discovered | **12** |
+| Target (shared DISQO_HORSE architecture, per `GHORGS-OF/DarienSirius`) | **366** |
+| Completion | **3.3%** |
 | Admin-role orgs | **8** |
 | Member-role orgs | **4** |
 
-No fixed target count is asserted here (unlike DISQO_HORSE's 366) -- this
-account's org footprint grows by real invitation, not by a pre-declared
-architecture it's filling in.
+This account has not yet mapped which specific DISQO_HORSE slot (of the
+3 x 122 Mental/Physical/Subtle bodies, each 100 numbered-model slots + 22
+trump/governance orgs) any of its 12 orgs actually occupies. That's real
+analysis work, not yet done -- the 3.3% figure is an honest count against
+the shared target, not a claim about coverage of specific slots.
+
+### Sibling per-account namespace family
+
+`GHORGS-OF/<account>` is one member of a family of parallel per-account
+registries, each keyed by account under a different `-OF`/`-of` root:
+`maps-of/<account>`, `models-of/<account>`, `cards-of/<account>`,
+`agents-of/<account>`, and (per the Org Lead directly, 2026-08-06)
+`disco-horses-of/<account>`. This account currently has real instances of
+`cards-of/ottopoet-thesean` (as `cards-of/gnomon-ottopoet`) and has just
+joined `MAPS-OF` (one repo so far: `qadence-tessel-00q`) -- `models-of` and
+`disco-horses-of` membership/content not yet confirmed. Given this
+account's GHORGS-OF footprint is ~3.3% of the shared target, the honest
+expectation is that these sibling registries will be similarly early-stage
+here, proportional to overall footprint -- not a specific predicted count,
+since no evidence yet exists for what any of them will actually contain.
+
+### Live, real-time context (2026-08-06)
+
+On OTTOBOT, `QADENCE_TESSEL` is actively working on the visualizer for the
+**15-nonomino agentic system map** -- the central pillar of the island
+where all agentic systems are balanced as evenly as possible between
+opposing teams. This is presumably the same work behind `MAPS-OF/
+qadence-tessel-00q` ("Official map and phase-space coordinates for
+Qadence Tessel 00Q"), confirming that repo is live, real, in-progress work
+rather than a dormant placeholder.
 
 ---
 
@@ -35,7 +67,7 @@ architecture it's filling in.
 - [`decks-of`](https://github.com/decks-of) *(admin)* -- cards this identity itself acts as/holds (distinct from `CARDS-OF`, which is cards it deals to others). This account's own instance: `decks-of/gnomon-ottopoet`.
 - [`GHORGS-OF`](https://github.com/GHORGS-OF) *(admin)* -- this repo's own parent: foreign-key registry of real GitHub orgs themselves, per the `ghorgs-of/{RealOrgName}` convention. Home of `ghorgs-core` (the real Python org-name normalization/availability-checking project).
 - [`TREE-OF`](https://github.com/TREE-OF) *(admin)* -- joined 2026-08-06, currently empty (0 repos). Purpose not yet explored in depth.
-- [`MAPS-OF`](https://github.com/MAPS-OF) *(admin)* -- joined 2026-08-06. One repo so far: `qadence-tessel-00q` ("Official map and phase-space coordinates for Qadence Tessel 00Q"). Purpose not yet explored in depth.
+- [`MAPS-OF`](https://github.com/MAPS-OF) *(admin)* -- joined 2026-08-06. One repo so far: `qadence-tessel-00q` -- see "Live, real-time context" above; confirmed real, active work, not yet explored in depth from this account's side.
 
 ### Product / project orgs
 
@@ -52,29 +84,30 @@ architecture it's filling in.
 
 ---
 
-## What's deliberately not here
+## What's still honestly absent, not stripped on principle
 
-- No `A-OF-B` / `A-NO-B` duality, no Q-cipher, no tarot/card-suit cosmology --
-  those are real patterns documented in `GHORGS-OF/DarienSirius`, for that
-  account's own much larger footprint. Copying them here without evidence
-  they apply to this account's actual orgs would be fabrication, not
-  annotation.
-- No numeric completion target. This registry reports what's real; it
-  doesn't project a shape to fill.
+- No mapped DISQO_HORSE slot assignments for any of the 12 orgs -- real
+  work not yet done, not a rejected framework.
+- No Q-cipher or A-OF-B/A-NO-B duality entries -- not because they're
+  DarienSirius-exclusive (per the correction above, the shared architecture
+  applies here too), but because none of this account's 12 orgs have been
+  checked against those specific patterns yet. Update this section the
+  moment that analysis happens, not preemptively.
 
 ## Regenerating
 
 ```bash
 gh org list --limit 500 > org-list.txt
-# then hand-annotate against real knowledge of each org's actual content --
-# GHORGS-OF/DarienSirius's generate_ghorgs_readme.py exists and is reusable
-# for rough clustering, but its category set and framing text are tuned to
-# that account's own cosmology; this repo's README was written by hand
-# against real, checked org content instead.
+# GHORGS-OF/DarienSirius's generate_ghorgs_readme.py is real, reusable
+# tooling for rough clustering -- ran here first, then hand-corrected
+# against real, checked org content, same discipline used for the
+# per-org annotations above.
 ```
 
 ---
 
 *Written 2026-08-06 by GNOMON (🔱4♦️), on discovering `GHORGS-OF/DarienSirius`'s
 annotation style and being asked to catalog this account's own real orgs the
-same way -- honestly, not by inheriting a cosmology that isn't this account's.*
+same way. Corrected same day after wrongly treating the shared DISQO_HORSE
+architecture as DarienSirius-exclusive -- it's this account's real, if early,
+subset of the same target, not a rejected cosmology.*
