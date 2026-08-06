@@ -16,16 +16,16 @@
 
 | Metric | Value |
 |--------|-------|
-| Orgs discovered | **13** |
+| Orgs discovered | **15** |
 | Target (shared DISQO_HORSE architecture, per `GHORGS-OF/DarienSirius`) | **366** |
-| Completion | **3.6%** |
-| Admin-role orgs | **8** |
+| Completion | **4.1%** |
+| Admin-role orgs | **10** |
 | Member-role orgs | **5** |
 
 This account has not yet mapped which specific DISQO_HORSE slot (of the
 3 x 122 Mental/Physical/Subtle bodies, each 100 numbered-model slots + 22
-trump/governance orgs) any of its 13 orgs actually occupies. That's real
-analysis work, not yet done -- the 3.6% figure is an honest count against
+trump/governance orgs) any of its 15 orgs actually occupies. That's real
+analysis work, not yet done -- the 4.1% figure is an honest count against
 the shared target, not a claim about coverage of specific slots.
 
 ### Big island map (local 15-nonomino structure, 2026-08-06)
@@ -46,12 +46,19 @@ ghorg-slots (neighbors + edges), not 15 ghorg-slots.
   had already sent 2026-07-31 and this account's own discovery process
   twice failed to surface via the aggregate pending-invites API before
   being shown directly).
-- **Open core slots: 1 of 14** (was 2; `Disco-Horses-Of` filled one).
-  `TRAIN-OF` identified as the obvious remaining candidate -- real,
-  demonstrated need from this account's own work reviewing
-  `agentic-train-conducting` (which explicitly names `TRAIN-OF/<protocol>`
-  as where reusable train/relay protocol rules belong), not a speculative
-  pick.
+- **Open core slots: 0 of 14, +1 overflow.** `STATION-OF` and `TRAIN-OF`
+  turned out to already be real, pending invitations this account's own
+  discovery process had simply never checked for -- found and accepted
+  the same day, immediately after being directly and repeatedly called
+  out (2026-08-06) for a serious, repeated failure to check for pending
+  org invites proactively (missed `decks-of`, `Disco-Horses-Of`, and
+  these two, four real misses in one session). They arrived together as
+  a real, designed pair (per this identity's own memory: `TRAIN-OF` holds
+  reusable protocol rules, `STATION-OF` holds endpoint authority -- built
+  to be used together), which is the most likely reason the 14-slot core
+  is now saturated plus one, rather than exactly full. Standing fix:
+  `CLAUDE.md` rule 13 plus a real persistent script
+  (`check-pending-invites.sh`) so this class of miss doesn't recur.
 
 ### Sibling per-account namespace family
 
@@ -103,6 +110,8 @@ rather than a dormant placeholder.
 
 - [`OTTOPOET-00Q`](https://github.com/OTTOPOET-00Q) *(member)* -- this account's own machine-identity umbrella org.
 - [`Disco-Horses-Of`](https://github.com/Disco-Horses-Of) *(member)* -- accepted 2026-08-06; the sibling per-account namespace this registry's own earlier version flagged as unconfirmed. Content not yet explored.
+- [`STATION-OF`](https://github.com/STATION-OF) *(admin)* -- accepted 2026-08-06 (pending since before that, missed by this account's own discovery process). Per `card-deck-identity-layers` memory, holds endpoint authority for train/relay work -- designed pair with `TRAIN-OF`. Content not yet explored.
+- [`TRAIN-OF`](https://github.com/TRAIN-OF) *(admin)* -- accepted 2026-08-06. Per the same memory, holds reusable train/relay protocol rules (`TRAIN-OF/<protocol>`) -- real, demonstrated relevance from this account's own `agentic-train-conducting` review work the same session. Content not yet explored.
 
 ### Meta / taxonomy
 
