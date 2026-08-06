@@ -16,17 +16,42 @@
 
 | Metric | Value |
 |--------|-------|
-| Orgs discovered | **12** |
+| Orgs discovered | **13** |
 | Target (shared DISQO_HORSE architecture, per `GHORGS-OF/DarienSirius`) | **366** |
-| Completion | **3.3%** |
+| Completion | **3.6%** |
 | Admin-role orgs | **8** |
-| Member-role orgs | **4** |
+| Member-role orgs | **5** |
 
 This account has not yet mapped which specific DISQO_HORSE slot (of the
 3 x 122 Mental/Physical/Subtle bodies, each 100 numbered-model slots + 22
-trump/governance orgs) any of its 12 orgs actually occupies. That's real
-analysis work, not yet done -- the 3.3% figure is an honest count against
+trump/governance orgs) any of its 13 orgs actually occupies. That's real
+analysis work, not yet done -- the 3.6% figure is an honest count against
 the shared target, not a claim about coverage of specific slots.
+
+### Big island map (local 15-nonomino structure, 2026-08-06)
+
+Per the Org Lead's own correction of an earlier, wrongly-centered version of
+this map: the centroid is **the account itself** (`ottopoet-thesean`), not
+any single ghorg -- 15 total nonomino slots = 1 account-centroid + 14
+ghorg-slots (neighbors + edges), not 15 ghorg-slots.
+
+- **Centroid**: the `ottopoet-thesean` account.
+- **Direct neighbors (6)**, chosen for real operational proximity to actual
+  work done, not aesthetic fit: `Agents-Of`, `SKILL-OF`, `OTTOPOET-00Q`,
+  `RULES-OF`, `GHORGS-OF`, `CARDS-OF`.
+- **Edges (7)**: `PlayFieldMultiplier` (the actual product -- birth ghorg,
+  but geometrically an edge/neighbor slot, not the centroid), `TypesAndLevelsOf`,
+  `TREE-OF`, `MAPS-OF`, `Office-Of`, `decks-of`, `Disco-Horses-Of` (joined
+  2026-08-06 -- a real, ~1-week-old pending invite the account-holder
+  had already sent 2026-07-31 and this account's own discovery process
+  twice failed to surface via the aggregate pending-invites API before
+  being shown directly).
+- **Open core slots: 1 of 14** (was 2; `Disco-Horses-Of` filled one).
+  `TRAIN-OF` identified as the obvious remaining candidate -- real,
+  demonstrated need from this account's own work reviewing
+  `agentic-train-conducting` (which explicitly names `TRAIN-OF/<protocol>`
+  as where reusable train/relay protocol rules belong), not a speculative
+  pick.
 
 ### Sibling per-account namespace family
 
@@ -77,6 +102,7 @@ rather than a dormant placeholder.
 ### Machine / account identity
 
 - [`OTTOPOET-00Q`](https://github.com/OTTOPOET-00Q) *(member)* -- this account's own machine-identity umbrella org.
+- [`Disco-Horses-Of`](https://github.com/Disco-Horses-Of) *(member)* -- accepted 2026-08-06; the sibling per-account namespace this registry's own earlier version flagged as unconfirmed. Content not yet explored.
 
 ### Meta / taxonomy
 
