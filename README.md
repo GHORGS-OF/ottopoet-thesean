@@ -1,93 +1,41 @@
 # GHORGS-OF/ottopoet-thesean
 
-> Registry of real GitHub org memberships for the `ottopoet-thesean` account.
-> **Correction, 2026-08-06**: the DISQO_HORSE architecture (366 orgs = 3x122
-> Mental/Physical/Subtle bodies) is the shared swarm-wide target, not a
-> cosmology private to the `DarienSirius` account -- an earlier version of
-> this README wrongly stripped it out on that assumption. `GHORGS-OF/
-> DarienSirius` is simply where it's most fully documented, because that
-> account has built the most of it so far (274/366, ~75%). This account's
-> 12 orgs are a real, much earlier-stage subset of the *same* target, not a
-> separate framework.
+Account-specific foreign-key index of organizational relationships and understanding.
 
----
+## Ghorginese 1.0 boundary (2026-12-30)
 
-## Landscape Summary
+[GHORGS-OF/DarienSirius](https://github.com/GHORGS-OF/DarienSirius) is the
+366-org, three-body Disco Horse reference implementation. Its namespace target
+was achieved on 2026-12-30. A live check found 366 active memberships: 365 admin
+roles and AWG51 as member; the intended core-account baseline is admin on all 366.
 
-| Metric | Value |
-|--------|-------|
-| Orgs discovered | **15** |
-| Target (shared DISQO_HORSE architecture, per `GHORGS-OF/DarienSirius`) | **366** |
-| Completion | **4.1%** |
-| Admin-role orgs | **10** |
-| Member-role orgs | **5** |
+[General GHORGS-OF principles](https://github.com/GHORGS-OF/ghorgs-of) impose no
+fixed body size or plan count. This account's footprint is not a universal
+completion percentage against 366. Membership counts are not body assignments.
 
-This account has not yet mapped which specific DISQO_HORSE slot (of the
-3 x 122 Mental/Physical/Subtle bodies, each 100 numbered-model slots + 22
-trump/governance orgs) any of its 15 orgs actually occupies. That's real
-analysis work, not yet done -- the 4.1% figure is an honest count against
-the shared target, not a claim about coverage of specific slots.
+Victor identifies Aurora-Thesean, Ottopoet-Thesean and Sedlec-Thesean as the three
+pilot accounts, each expected to pilot one 122-org reference form. No assignment
+is fixed. This account may develop relationships with orgs unavailable to
+DarienSirius and independent bodies, potentially of 122 orgs, overlapping the
+reference in any number of orgs. Body and plan experiments belong on their
+appropriate distributed surfaces, including the reserved bodies-of/plans-of
+namespaces.
 
-### Big island map (local 15-nonomino structure, 2026-08-06)
+Ghorginese language, plans, designs and specifications enter major version 1.
+Tool and protocol versions remain independent.
 
-Per the Org Lead's own correction of an earlier, wrongly-centered version of
-this map: the centroid is **the account itself** (`ottopoet-thesean`), not
-any single ghorg -- 15 total nonomino slots = 1 account-centroid + 14
-ghorg-slots (neighbors + edges), not 15 ghorg-slots.
+## Dated account evidence
 
-- **Centroid**: the `ottopoet-thesean` account.
-- **Direct neighbors (6)**, chosen for real operational proximity to actual
-  work done, not aesthetic fit: `Agents-Of`, `SKILL-OF`, `OTTOPOET-00Q`,
-  `RULES-OF`, `GHORGS-OF`, `CARDS-OF`.
-- **Edges (7)**: `PlayFieldMultiplier` (the actual product -- birth ghorg,
-  but geometrically an edge/neighbor slot, not the centroid), `TypesAndLevelsOf`,
-  `TREE-OF`, `MAPS-OF`, `Office-Of`, `decks-of`, `Disco-Horses-Of` (joined
-  2026-08-06 -- a real, ~1-week-old pending invite the account-holder
-  had already sent 2026-07-31 and this account's own discovery process
-  twice failed to surface via the aggregate pending-invites API before
-  being shown directly).
-- **Open core slots: 0 of 14, +1 overflow.** `STATION-OF` and `TRAIN-OF`
-  turned out to already be real, pending invitations this account's own
-  discovery process had simply never checked for -- found and accepted
-  the same day, immediately after being directly and repeatedly called
-  out (2026-08-06) for a serious, repeated failure to check for pending
-  org invites proactively (missed `decks-of`, `Disco-Horses-Of`, and
-  these two, four real misses in one session). They arrived together as
-  a real, designed pair (per this identity's own memory: `TRAIN-OF` holds
-  reusable protocol rules, `STATION-OF` holds endpoint authority -- built
-  to be used together), which is the most likely reason the 14-slot core
-  is now saturated plus one, rather than exactly full. Standing fix:
-  `CLAUDE.md` rule 13 plus a real persistent script
-  (`check-pending-invites.sh`) so this class of miss doesn't recur.
+The preserved 2026-08-06 snapshot records **15 memberships**. These historical
+counts and per-org roles have not been independently refreshed in this change;
+they must not be read as present-day permissions. DarienSirius's current count
+does not substitute for this account's own authenticated evidence.
 
-### Sibling per-account namespace family
+See [original historical registry](HISTORY-2026-08-06.md) for its narrative and
+provenance. It preserves the earlier, now-superseded universal-target framing as
+history. The encapsulation principles above supersede that framing.
 
-`GHORGS-OF/<account>` is one member of a family of parallel per-account
-registries, each keyed by account under a different `-OF`/`-of` root:
-`maps-of/<account>`, `models-of/<account>`, `cards-of/<account>`,
-`agents-of/<account>`, and (per the Org Lead directly, 2026-08-06)
-`disco-horses-of/<account>`. This account currently has real instances of
-`cards-of/ottopoet-thesean` (as `cards-of/gnomon-ottopoet`) and has just
-joined `MAPS-OF` (one repo so far: `qadence-tessel-00q`) -- `models-of` and
-`disco-horses-of` membership/content not yet confirmed. Given this
-account's GHORGS-OF footprint is ~3.3% of the shared target, the honest
-expectation is that these sibling registries will be similarly early-stage
-here, proportional to overall footprint -- not a specific predicted count,
-since no evidence yet exists for what any of them will actually contain.
-
-### Live, real-time context (2026-08-06)
-
-On OTTOBOT, `QADENCE_TESSEL` is actively working on the visualizer for the
-**15-nonomino agentic system map** -- the central pillar of the island
-where all agentic systems are balanced as evenly as possible between
-opposing teams. This is presumably the same work behind `MAPS-OF/
-qadence-tessel-00q` ("Official map and phase-space coordinates for
-Qadence Tessel 00Q"), confirming that repo is live, real, in-progress work
-rather than a dormant placeholder.
-
----
-
-## Org Catalog
+## Historical organization annotations (2026-08-06)
 
 ### `-OF` namespace (steward/dogfooder role -- see this account's own
 `steward-of-the-of-namespaces` memory)
@@ -119,30 +67,9 @@ rather than a dormant placeholder.
 
 ---
 
-## What's still honestly absent, not stripped on principle
+## Refreshing
 
-- No mapped DISQO_HORSE slot assignments for any of the 12 orgs -- real
-  work not yet done, not a rejected framework.
-- No Q-cipher or A-OF-B/A-NO-B duality entries -- not because they're
-  DarienSirius-exclusive (per the correction above, the shared architecture
-  applies here too), but because none of this account's 12 orgs have been
-  checked against those specific patterns yet. Update this section the
-  moment that analysis happens, not preemptively.
-
-## Regenerating
-
-```bash
-gh org list --limit 500 > org-list.txt
-# GHORGS-OF/DarienSirius's generate_ghorgs_readme.py is real, reusable
-# tooling for rough clustering -- ran here first, then hand-corrected
-# against real, checked org content, same discipline used for the
-# per-org annotations above.
-```
-
----
-
-*Written 2026-08-06 by GNOMON (🔱4♦️), on discovering `GHORGS-OF/DarienSirius`'s
-annotation style and being asked to catalog this account's own real orgs the
-same way. Corrected same day after wrongly treating the shared DISQO_HORSE
-architecture as DarienSirius-exclusive -- it's this account's real, if early,
-subset of the same target, not a rejected cosmology.*
+Use authenticated paginated organization and membership evidence for this
+account, record observation time and roles, and update annotations after reading
+the actual component. Do not infer membership from a similar name, another
+account's registry or public visibility. A registry entry grants no authority.
