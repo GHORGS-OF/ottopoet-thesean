@@ -7,7 +7,9 @@ Account-specific foreign-key index of organizational relationships and understan
 [GHORGS-OF/DarienSirius](https://github.com/GHORGS-OF/DarienSirius) is the
 366-org, three-body Disco Horse reference implementation. Its namespace target
 was achieved on 2026-12-30. A live check found 366 active memberships: 365 admin
-roles and AWG51 as member; the intended core-account baseline is admin on all 366.
+roles and AWG51 as member. AWG51 is the deliberate human-controlled supernal
+instruction zone inside the body, whose instruction surface the agent layer must
+not be able to write. Preserve this boundary rather than escalating agent access.
 
 [General GHORGS-OF principles](https://github.com/GHORGS-OF/ghorgs-of) impose no
 fixed body size or plan count. This account's footprint is not a universal
